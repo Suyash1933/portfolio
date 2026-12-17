@@ -59,24 +59,24 @@ const experiences = [
       'Achieved zero data loss across 500+ simulated crash-recovery test executions.',
     ],
   },
-  {
-    company: 'Skillfied',
-    role: 'Data Science Intern',
-    period: 'May 2025 – June 2025',
-    type: 'Machine Learning',
-    color: '#6dfabd',
-    tech: ['Python', 'Pandas', 'NumPy', 'Scikit-Learn', 'LSTM', 'Jupyter'],
-    certificate: 'https://drive.google.com/file/d/1aRrid7dTbeYx1q8pGvieV3J1PC5tmGxU/view?usp=sharing',
-    description:
-      'Developed a deep learning forecasting pipeline for cultivated-meat production using LSTM networks. Improved prediction accuracy by 18% and stability by 20% through rigorous feature engineering and cross-validation — delivering insights that directly informed stakeholder scaling decisions.',
-    points: [
-      'Built an LSTM-based time series model to forecast cultivated-meat production trends (+18% accuracy).',
-      'Performed preprocessing, feature engineering, and hyperparameter tuning (+20% stability).',
-      'Visualized model outputs in Jupyter Notebook for data-driven analysis.',
-      'Implemented rolling-window cross-validation to prevent data leakage and ensure robust performance.',
-      'Delivered final report with actionable insights informing production scaling decisions.',
-    ],
-  },
+  // {
+  //   company: 'Skillfied',
+  //   role: 'Data Science Intern',
+  //   period: 'May 2025 – June 2025',
+  //   type: 'Machine Learning',
+  //   color: '#6dfabd',
+  //   tech: ['Python', 'Pandas', 'NumPy', 'Scikit-Learn', 'LSTM', 'Jupyter'],
+  //   certificate: 'https://drive.google.com/file/d/1aRrid7dTbeYx1q8pGvieV3J1PC5tmGxU/view?usp=sharing',
+  //   description:
+  //     'Developed a deep learning forecasting pipeline for cultivated-meat production using LSTM networks. Improved prediction accuracy by 18% and stability by 20% through rigorous feature engineering and cross-validation — delivering insights that directly informed stakeholder scaling decisions.',
+  //   points: [
+  //     'Built an LSTM-based time series model to forecast cultivated-meat production trends (+18% accuracy).',
+  //     'Performed preprocessing, feature engineering, and hyperparameter tuning (+20% stability).',
+  //     'Visualized model outputs in Jupyter Notebook for data-driven analysis.',
+  //     'Implemented rolling-window cross-validation to prevent data leakage and ensure robust performance.',
+  //     'Delivered final report with actionable insights informing production scaling decisions.',
+  //   ],
+  // },
 ]
 
 export default function ExperienceWindow() {
