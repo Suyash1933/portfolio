@@ -4,6 +4,24 @@ import { ChevronRight, Award, ExternalLink } from 'lucide-react'
 
 const experiences = [
   {
+  company: 'Juniper Square',
+  role: 'Software Engineering Intern',
+  period: 'Sep 2026 – Present',
+  type: 'Full-Stack',
+  color: '#8b5cf6',
+  tech: ['Python','FastAPI','PostgreSQL','GraphQL','Kafka','Temporal','React','TypeScript','MCP'],
+  description:
+    'Building Data Vault — a centralized, schema-driven reference data platform replacing YAML-based configuration for Clients, Arenas, and Funds, with governed data access, event-driven GPX synchronization, and AI-agent integrations.',
+  points: [
+    'Built Data Vault, replacing YAML-based reference data with a centralized PostgreSQL-backed system for Clients, Arenas, and Funds, featuring runtime-configurable schemas, nested groups/lists, reusable fields, and versioned schema publishing.',
+    'Developed a schema-driven admin interface using React, TypeScript, and federated GraphQL, enabling dynamic schema configuration, record management, field-level permissions, and preset administration without type-specific frontend implementations.',
+    'Architected a unified backend with Python/FastAPI, exposing REST, GraphQL, and MCP interfaces through a shared service layer, enabling internal services and AI agents to discover schemas, query records, and perform authorized data updates.',
+    'Implemented a centralized write path enforcing field-level authorization, GPX-owned field restrictions, validation, provenance tracking, versioned values, optimistic concurrency control, and transactional audit logging.', 
+    'Built event-driven GPX synchronization using Kafka consumers to ingest Fund and Arena updates, with field mapping, timestamp-based ordering, idempotent processing, and invalid-write rejection while preserving the last valid state.',
+    'Developed Temporal workflows for initial GPX backfill, nightly reconciliation, and versioned preset propagation, supporting drift detection, retry-safe execution, and controlled updates across selected fund records.'
+  ],
+},
+  {
     company: 'SwasthiQ',
     role: 'Software Engineering Intern',
     period: 'Remote',
