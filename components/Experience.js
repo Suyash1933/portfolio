@@ -6,7 +6,7 @@ const experiences = [
   {
   company: 'Juniper Square',
   role: 'Software Engineering Intern',
-  period: 'Sep 2026 – Present',
+  period: 'Aug 2026 – Present',
   type: 'Full-Stack',
   color: '#8b5cf6',
   tech: ['Python','FastAPI','PostgreSQL','GraphQL','Kafka','Temporal','React','TypeScript','MCP'],
@@ -24,7 +24,7 @@ const experiences = [
   {
     company: 'SwasthiQ',
     role: 'Software Engineering Intern',
-    period: 'Remote',
+    period: 'April 2026 - Aug 2026',
     type: 'Full-Stack',
     color: '#00d9ff',
     tech: ['Next.js', 'Python', 'FastAPI', 'PostgreSQL', 'AWS Lambda', 'Cognito', 'S3', 'Razorpay'],
