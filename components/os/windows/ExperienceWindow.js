@@ -10,6 +10,7 @@ const experiences = [
     type: 'Full-Stack',
     color: '#00d9ff',
     tech: ['Next.js', 'Python', 'FastAPI', 'PostgreSQL', 'AWS Lambda', 'Cognito', 'S3', 'Razorpay'],
+    certificate: 'https://drive.google.com/file/d/1jNT5PnD05MBzMAUM6c1zRb_eku2QHEZQ/view?usp=sharing',
     description:
       'Built core modules of Kaagazy EMR — a full-stack clinical platform for Indian clinics featuring AI Scribe, Razorpay billing, role-aware onboarding, and defence-in-depth credential gating, deployed serverless on AWS.',
     points: [
